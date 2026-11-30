@@ -17,12 +17,12 @@ compiles by hand too. If you use the template and find any bugs, issue reports a
 
 ```
 ├── 00_preamble.tex       Packages, settings, preamble (and the switches of the variants)
-├── 01_metadata.tex       Title, authors and affiliations (the authors: left out of an anonymous version)
+├── 01_metadata.tex       Everything about the paper but its text: title, running title, keywords, authors, statements
 ├── 1_index.Rnw           Main file — knit this to compile
 ├── 2_main.Rnw            Main body
 ├── 3_appendix1.Rnw       Appendix 1
 ├── 4_appendix2.Rnw       Appendix 2
-├── title_page.tex        The title page, for journals that ask for it apart (a document of its own)
+├── title_page.tex        The title page, for journals that ask for it apart: keep what the journal asks for
 ├── cover_letter.tex      The cover letter (a document of its own)
 └── .manuscript.lua       manuscript.nvim's options for this paper: a journal's variant
 ```

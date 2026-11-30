@@ -1,6 +1,8 @@
-% the title, and the authors and their affiliations (the authors: left out of an anonymous
-% version, and of its source in a submission)
+% everything about the paper but its text: the main text prints it in the usual order (the authors
+% and the statements only when it is named), and title_page.tex what a journal asks for there
 \title{Title}
+\newcommand{\paperrunningtitle}{Running title}
+\newcommand{\paperkeywords}{keyword one; keyword two}
 
 \ifanonymous
 \author{} % (with authblk, no \author at all would print LaTeX's warning as text)
@@ -13,3 +15,9 @@
 \affil[2]{Affiliation Two}
 \affil[*]{Corresponding author: email@email.com}
 \fi
+
+\newcommand{\paperacknowledgements}{}
+\newcommand{\paperfunding}{}
+\newcommand{\paperconflicts}{The authors declare no conflict of interest.}
+\newcommand{\papercontributions}{}
+\newcommand{\paperdata}{}

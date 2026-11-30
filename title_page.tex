@@ -1,13 +1,25 @@
-% the title page, for journals that ask for it apart (:Manuscript submit builds it, with the authors)
+% the title page, for journals that ask for it apart (:Manuscript submit builds it, with the authors):
+% keep what the journal asks for
 \input{00_preamble}
 \begin{document}
 \maketitle
 
-\noindent\textbf{Running title:}
+\noindent\textbf{Running title:} \paperrunningtitle
 
-\noindent\textbf{Keywords:}
+\noindent\textbf{Keywords:} \paperkeywords
 
-\noindent\textbf{Data availability:}
+\section*{Acknowledgements}
+\paperacknowledgements
 
-\noindent\textbf{Conflict of interest:} The authors declare no conflict of interest.
+\section*{Funding}
+\paperfunding
+
+\section*{Conflict of interest}
+\paperconflicts
+
+\section*{Author contributions}
+\papercontributions
+
+\section*{Data availability}
+\paperdata
 \end{document}
